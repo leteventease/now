@@ -1,0 +1,129 @@
+.app {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: white;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.15);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+  margin-top: 70px; /* Only header height */
+}
+
+.recipe-detail-open .filters-section {
+  display: none;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white;
+}
+
+.loading-spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #f9735c;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.error-container i {
+  font-size: 3rem;
+  color: #dc2626;
+  margin-bottom: 1rem;
+}
+
+.error-container h3 {
+  font-size: 1.3rem;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+
+.error-container p {
+  color: #64748b;
+  margin-bottom: 1.5rem;
+}
+
+.retry-btn {
+  background: #f9735c;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.5rem;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.retry-btn:hover {
+  background: #f86a4a;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(249,115,92,0.2);
+}
+
+.results-info {
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f0f4fa;
+  color: #64748b;
+  background: white;
+  font-size: 0.9rem;
+}
+
+.favorites-badge {
+  background: #fff4f0;
+  color: #f9735c;
+  padding: 0.3rem 0.8rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.favorites-badge i {
+  color: #f9735c;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-top: 60px;
+  }
+  
+  .results-info {
+    padding: 0.6rem 1rem;
+    flex-direction: column;
+    gap: 0.3rem;
+    align-items: flex-start;
+    font-size: 0.8rem;
+  }
+}
